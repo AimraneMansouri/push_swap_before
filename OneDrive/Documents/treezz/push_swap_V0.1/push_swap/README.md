@@ -114,7 +114,7 @@ operation line (unknown name, extra characters, missing final newline).
 
 ## Contributions
 
-- **login1**: aimansou
+- **login1**: ...
 - **login2**: 
 
 ## Resources
